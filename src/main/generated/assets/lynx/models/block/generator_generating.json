@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/orientable",
-  "textures": {
-    "front": "lynx:block/generator_front_generating",
-    "side": "lynx:block/generator_side",
-    "top": "lynx:block/generator_top"
-  }
-}
