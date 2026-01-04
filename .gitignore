@@ -39,3 +39,11 @@ replay_*.log
 *.hprof
 *.jfr
 notes.md
+
+tmp/
+!tmp/.gitkeep
+
+.claude
+!.claude/commands
+!.claude/skills
+!.claude/agents

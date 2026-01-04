@@ -1,0 +1,8 @@
+{
+  "game_rules": {
+    "doMobSpawning": false,
+    "doWeatherCycle": false,
+    "doDaylightCycle": false,
+    "commandBlockOutput": false
+  }
+}
